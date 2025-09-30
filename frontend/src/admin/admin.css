@@ -1,0 +1,255 @@
+.dashboard-container {
+    font-family: 'Arial', sans-serif;
+    background-color: #f9f9f9;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.supplier-select {
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.supplier-select label {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.supplier-select select {
+    padding: 8px 12px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    min-width: 200px;
+}
+
+.supplier-select button {
+    padding: 8px 16px;
+    font-size: 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.supplier-select button:hover {
+    background-color: #0056b3;
+}
+
+.mapping-container {
+    margin-top: 30px;
+}
+
+.tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.tabs button {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    background: #f5f5f5;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.tabs .active-tab {
+    background: #007bff;
+    color: white;
+}
+
+.main-container {
+    width: 70%;
+    margin: 0px auto;
+}
+
+.mapping-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.mapping-table th,
+.mapping-table td {
+    border: 1px solid #ccc;
+    padding: 8px;
+}
+
+.mapping-table input {
+    width: 100%;
+    padding: 6px;
+}
+.editor-container {
+    padding: 30px;
+    font-family: "Segoe UI", sans-serif;
+}
+
+h2 {
+    margin-top: 0px;
+    color: #333;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 4px;
+}
+
+h4 {
+    margin-top: 20px;
+    color: #007bff;
+}
+
+.xml-fields,
+.tabs-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.xml-fields input,
+.tabs-section input {
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    min-width: 200px;
+}
+
+.temp-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.temp-section ul {
+    list-style: disc;
+    padding-left: 20px;
+}
+
+.dynamic-section {
+    margin-top: 20px;
+    overflow-x: auto;
+}
+
+.dynamic-section table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.dynamic-section th,
+.dynamic-section td {
+    padding: 8px;
+    border: 1px solid #ccc;
+}
+
+.dynamic-section input {
+    width: 100%;
+    padding: 6px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+.input-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.input-row input {
+    flex: 1;
+    padding: 6px;
+}
+
+.input-row button {
+    padding: 4px 10px;
+    background: #dc3545;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+.xml-fields,
+.tabs-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 12px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.input-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: #f9f9f9;
+    padding: 6px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+.input-row input {
+    flex: 1;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.input-row button {
+    background-color: #dc3545;
+    border: none;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.input-row button:hover {
+    background-color: #c82333;
+}
+
+.add-button {
+    padding: 8px 12px;
+    background-color: #f1f1f1;
+    border: 1px dashed #aaa;
+    color: #333;
+    font-size: 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 8px;
+    width: fit-content;
+}
+
+.add-button:hover {
+    background-color: #e4e4e4;
+}
+.input-row select {
+  padding: 6px 10px;
+  font-size: 14px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  background-color: white;
+  width: 100%;
+  max-width: 300px;
+  cursor: pointer;
+}
+
+.input-row select:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 3px rgba(0, 123, 255, 0.5);
+}

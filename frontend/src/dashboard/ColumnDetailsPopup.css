@@ -1,0 +1,207 @@
+*{
+    outline: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Modal Overlay */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+}
+
+/* Modal Title */
+h2.modal-title {
+    font-size: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+/* Table */
+.column-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.column-table th,
+.column-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+/* Disabled Input */
+.disabled-input {
+    background: #f0f0f0;
+    border: none;
+    padding: 5px;
+}
+
+/* Close Button */
+
+.close-btn-container{
+    justify-self: center;
+}
+
+.close-btn {
+    background: red;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 20px;
+}
+
+/* Open Modal Button */
+.open-modal-btn {
+    background: #007bff;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+
+.column-details-button-container {
+    margin-left: auto;
+    padding-top: 5px;
+    text-align: right;
+}
+
+.column-details-button {
+    background-color: #3498db;
+    text-transform: uppercase;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    cursor: pointer;
+    border-radius: 20px;
+}
+
+.column-details-button:hover {
+    background-color: #3498db90;
+}
+
+
+
+
+input {
+    padding: 2px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+}
+
+
+.modal-description {
+    max-height: 60vh;
+    overflow-y: auto;
+}
+
+
+
+/* Custom Scrollbar for Chrome, Edge & Safari */
+.modal-description::-webkit-scrollbar {
+    width: 8px;
+}
+
+.modal-description::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.modal-description::-webkit-scrollbar-thumb {
+    background: #007bff;
+    border-radius: 5px;
+}
+
+.modal-description::-webkit-scrollbar-thumb:hover {
+    background: #0056b3;
+}
+
+/* Scrollbar for Firefox */
+.modal-description {
+    scrollbar-width: thin;
+    scrollbar-color: #ddd #f1f1f1;
+    border-radius: 5px;
+    box-shadow: 0 1px 1px rgba(9, 30, 66, .25), 0 0 1px 1px rgba(9, 30, 66, .13);
+}
+
+/* Table Scrollbar */
+.column-table {
+    width: 100%;
+    border-collapse: collapse;
+    max-height: 60vh;
+    overflow-y: auto;
+}
+
+/* Table Header */
+.column-table thead {
+    position: sticky;
+    top: 0;
+    background: #004080;
+    color: white;
+    z-index: 2;
+}
+
+/* Table Styles */
+.column-table th,
+.column-table td {
+    border: 1px solid #ddd;
+    padding: 4px;
+    text-align: center;
+    white-space: nowrap;
+    /* Prevents text wrapping */
+}
+
+.column-table th {
+    padding: 12px !important;
+}
+
+/* Disabled Input for Old Column */
+.disabled-input {
+    background: none;
+    border: none;
+    padding: 5px;
+    cursor: not-allowed;
+}
+
+/* Close Button */
+.close-btn {
+    background: #307fdc;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+/* Open Modal Button */
+.open-modal-btn {
+    background: #007bff;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.modal-content{
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 25px;
+    box-shadow: 0 1px 1px #091e4240, 0 0 1px 1px #091e4221;
+}
+
+.new_column_name{
+    width: -moz-available;
+    width: -webkit-fill-available;
+}
